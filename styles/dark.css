@@ -9,9 +9,14 @@
   --text-color: #f1b2ce;
   --accent-color: #ff0070;
   --accent-color-transparent: rgb(255 0 112 / 0.5);
+  --border-color: #ff0070;
+  --menu-color: #ff0070;
   --title-color: #db00ff;
+  --title-shadow-color: #ff0070;
   --decor-text-color: #000028;
   --section-title-color: #ff0070;
-  --cover-image: url(../images/cover-image-dark.png);
-  --rec-display: block;
+  --link-color: #ffbeee;
+  --link-shadow-color: #ff0070;
+  --cover-image: none;
+  --rec-display: flex;
 }

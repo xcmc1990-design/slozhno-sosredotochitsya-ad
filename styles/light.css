@@ -5,26 +5,36 @@
 */
 
 :root.theme-light {
-  --bg-color: #fff1f7;
-  --text-color: #000;
+  --bg-color: #fff2fb;
+  --text-color: #33282c;
   --accent-color: #ff8dcb;
   --accent-color-transparent: rgb(255 141 203 / 0.5);
+  --border-color: #33282c;
+  --menu-color: #33282c;
   --title-color: #ffc2e6;
-  --decor-text-color: #000;
-  --section-title-color: #000;
+  --title-shadow-color: #ff0070;
+  --decor-text-color: #33282c;
+  --section-title-color: #33282c;
+  --link-color: #33282c;
+  --link-shadow-color: #ff0070;
   --cover-image: url(../images/cover-image-light.png);
   --rec-display: none;
 }
 
 @media (prefers-color-scheme: light) {
   :root {
-    --bg-color: #fff1f7;
-    --text-color: #000;
+    --bg-color: #fff2fb;
+    --text-color: #33282c;
     --accent-color: #ff8dcb;
     --accent-color-transparent: rgb(255 141 203 / 0.5);
+    --border-color: #33282c;
+    --menu-color: #33282c;
     --title-color: #ffc2e6;
-    --decor-text-color: #000;
-    --section-title-color: #000;
+    --title-shadow-color: #ff0070;
+    --decor-text-color: #33282c;
+    --section-title-color: #33282c;
+    --link-color: #33282c;
+    --link-shadow-color: #ff0070;
     --cover-image: url(../images/cover-image-light.png);
     --rec-display: none;
   }
